@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>rohit.parit | Site Reliability & Cloud Infrastructure Engineer</title>
+    <title>Rohit Parit | Enterprise SAP Basis &amp; Security Administration</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -79,8 +79,6 @@
                 radial-gradient(ellipse 70% 50% at 50% 15%, rgba(28, 105, 212, 0.20) 0%, transparent 68%),
                 radial-gradient(ellipse 45% 40% at 80% 85%, rgba(225, 29, 72, 0.08) 0%, transparent 60%);
 
-            --svg-stroke-primary: rgba(28, 105, 212, 0.42);
-            --svg-stroke-secondary: rgba(0, 178, 255, 0.25);
             --svg-stroke-crimson: rgba(225, 29, 72, 0.22);
             --scrollbar-thumb: rgba(255, 255, 255, 0.18);
         }
@@ -124,13 +122,10 @@
                 radial-gradient(ellipse 70% 50% at 50% 15%, rgba(20, 86, 184, 0.12) 0%, transparent 68%),
                 radial-gradient(ellipse 45% 40% at 80% 85%, rgba(225, 29, 72, 0.05) 0%, transparent 60%);
 
-            --svg-stroke-primary: rgba(20, 86, 184, 0.26);
-            --svg-stroke-secondary: rgba(2, 132, 199, 0.18);
             --svg-stroke-crimson: rgba(225, 29, 72, 0.16);
             --scrollbar-thumb: rgba(11, 17, 32, 0.22);
         }
 
-        /* Smooth Multi-Property Theme Transitions */
         body, header, section, footer, .glass-header, .glass-drawer, .showroom-pill, .hairline-b, .hairline-t, .hairline-divide > *, .node-disc, .node-tag {
             transition: background-color 0.45s cubic-bezier(0.22, 1, 0.36, 1),
                         color 0.45s cubic-bezier(0.22, 1, 0.36, 1),
@@ -138,12 +133,10 @@
                         box-shadow 0.45s cubic-bezier(0.22, 1, 0.36, 1);
         }
 
-        /* M-Sport Tri-Color Precision Stripe */
         .m-tri-stripe {
             background: linear-gradient(90deg, #00B2FF 0%, #1C69D4 58%, #E11D48 100%);
         }
 
-        /* Metallic Showroom Display Typography */
         .metallic-headline {
             background: var(--metallic-gradient);
             -webkit-background-clip: text;
@@ -158,26 +151,12 @@
             background-clip: text;
         }
 
-        /* Ambient Showroom Lighting Layers */
-        .lighting-hero {
-            background-image: var(--hero-spotlight);
-        }
-        .lighting-left {
-            background-image: var(--band-spotlight-left);
-        }
-        .lighting-center {
-            background-image: var(--band-spotlight-center);
-        }
+        .lighting-hero { background-image: var(--hero-spotlight); }
+        .lighting-left { background-image: var(--band-spotlight-left); }
+        .lighting-center { background-image: var(--band-spotlight-center); }
+        .glass-header { background-color: var(--bg-header); }
+        .glass-drawer { background-color: var(--bg-drawer); }
 
-        /* Adaptive Glassmorphic Navigation */
-        .glass-header {
-            background-color: var(--bg-header);
-        }
-        .glass-drawer {
-            background-color: var(--bg-drawer);
-        }
-
-        /* Tactile Automotive Pill Badges (Zero Square Boxes) */
         .showroom-pill {
             background-color: var(--pill-bg);
             border: 1px solid var(--pill-border);
@@ -190,23 +169,13 @@
             transform: translateY(-1px);
         }
 
-        /* Hairline Architectural Rules */
-        .hairline-b {
-            border-bottom: 1px solid var(--hairline);
-        }
-        .hairline-t {
-            border-top: 1px solid var(--hairline);
-        }
-        .hairline-divide > :not([hidden]) ~ :not([hidden]) {
-            border-top: 1px solid var(--hairline);
-        }
+        .hairline-b { border-bottom: 1px solid var(--hairline); }
+        .hairline-t { border-top: 1px solid var(--hairline); }
+        .hairline-divide > :not([hidden]) ~ :not([hidden]) { border-top: 1px solid var(--hairline); }
         @media (min-width: 768px) {
-            .hairline-md-r {
-                border-right: 1px solid var(--hairline);
-            }
+            .hairline-md-r { border-right: 1px solid var(--hairline); }
         }
 
-        /* Aerodynamic SVG Light Trail Animation */
         @keyframes dashFlow {
             0% { stroke-dashoffset: 1200; }
             100% { stroke-dashoffset: 0; }
@@ -216,7 +185,6 @@
             animation: dashFlow 11s linear infinite;
         }
 
-        /* Scroll Reveal */
         .reveal {
             opacity: 0;
             transform: translateY(22px);
@@ -224,12 +192,8 @@
                         transform 0.75s cubic-bezier(0.22, 1, 0.36, 1),
                         background-color 0.45s ease;
         }
-        .reveal.active {
-            opacity: 1;
-            transform: translateY(0);
-        }
+        .reveal.active { opacity: 1; transform: translateY(0); }
 
-        /* Circular DevSecOps Pipeline Nodes */
         .pipeline-node .node-disc {
             background-color: var(--pill-bg);
             border: 1px solid var(--pill-border);
@@ -254,23 +218,12 @@
             color: var(--text-primary);
         }
 
-        /* Custom Sleek Scrollbar */
-        ::-webkit-scrollbar {
-            width: 6px;
-        }
-        ::-webkit-scrollbar-track {
-            background: var(--bg-base);
-        }
-        ::-webkit-scrollbar-thumb {
-            background: var(--scrollbar-thumb);
-            border-radius: 9999px;
-        }
-        ::-webkit-scrollbar-thumb:hover {
-            background: var(--accent-blue);
-        }
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: var(--bg-base); }
+        ::-webkit-scrollbar-thumb { background: var(--scrollbar-thumb); border-radius: 9999px; }
+        ::-webkit-scrollbar-thumb:hover { background: var(--accent-blue); }
     </style>
     <script>
-        // Prevent theme flash on load
         (function() {
             const saved = localStorage.getItem('rp-showroom-theme');
             if (saved === 'light') {
@@ -282,17 +235,12 @@
 </head>
 <body class="bg-showroomBase text-inkPrimary font-sans antialiased selection:bg-mBlue selection:text-white overflow-x-hidden">
 
-    <!-- Top M-Sport Inspired Tri-Color Precision Hairline -->
     <div class="h-[3px] w-full m-tri-stripe fixed top-0 left-0 z-[60]"></div>
 
-    <!-- ===================================================================== -->
-    <!-- STICKY FROSTED-GLASS SHOWROOM NAVIGATION                              -->
-    <!-- ===================================================================== -->
+    <!-- STICKY FROSTED-GLASS NAVIGATION -->
     <header class="sticky top-[3px] z-50 glass-header backdrop-blur-2xl hairline-b">
         <div class="max-w-7xl mx-auto px-6 sm:px-10 lg:px-14">
             <div class="flex items-center justify-between h-20">
-                
-                <!-- Brand Wordmark with Tri-Color Precision Slash Accent -->
                 <a href="#overview" class="inline-flex items-center space-x-3 group focus:outline-none">
                     <span class="inline-flex items-center space-x-[3px]" aria-hidden="true">
                         <span class="w-[3px] h-4 rounded-full bg-[#00B2FF] transform -skew-x-12 transition-transform group-hover:scale-y-110"></span>
@@ -304,30 +252,24 @@
                     </span>
                 </a>
 
-                <!-- Smooth Anchor Links -->
-                <nav class="hidden lg:flex items-center space-x-7">
+                <nav class="hidden lg:flex items-center space-x-6">
                     <a href="#overview" class="text-[13px] font-medium tracking-wide text-inkSecondary hover:text-inkPrimary transition-colors">Overview</a>
-                    <a href="#telemetry" class="text-[13px] font-medium tracking-wide text-inkSecondary hover:text-inkPrimary transition-colors">Telemetry</a>
+                    <a href="#enterprise" class="text-[13px] font-medium tracking-wide text-inkSecondary hover:text-inkPrimary transition-colors">Enterprise Alignment</a>
                     <a href="#experience" class="text-[13px] font-medium tracking-wide text-inkSecondary hover:text-inkPrimary transition-colors">Experience</a>
-                    <a href="#capabilities" class="text-[13px] font-medium tracking-wide text-inkSecondary hover:text-inkPrimary transition-colors">Capabilities</a>
+                    <a href="#capabilities" class="text-[13px] font-medium tracking-wide text-inkSecondary hover:text-inkPrimary transition-colors">SAP Skills</a>
                     <a href="#devsecops" class="text-[13px] font-medium tracking-wide text-inkSecondary hover:text-inkPrimary transition-colors">DevSecOps</a>
                     <a href="#credentials" class="text-[13px] font-medium tracking-wide text-inkSecondary hover:text-inkPrimary transition-colors">Credentials</a>
                     <a href="#contact" class="text-[13px] font-medium tracking-wide text-inkSecondary hover:text-inkPrimary transition-colors">Contact</a>
                 </nav>
 
-                <!-- Right Controls: Dark/Light Mode Pill Switcher + Executive CTA -->
                 <div class="flex items-center space-x-2.5 sm:space-x-3">
                     <button id="themeToggleBtn" onclick="toggleShowroomTheme()" aria-label="Switch Showroom Theme" class="showroom-pill inline-flex items-center space-x-2 px-3.5 sm:px-4 py-2 rounded-full text-inkPrimary text-xs font-semibold tracking-wide cursor-pointer">
-                        <span id="themeIcon" class="text-mCyan flex items-center justify-center">
-                            <i class="fa-solid fa-sun text-xs"></i>
-                        </span>
+                        <span id="themeIcon" class="text-mCyan flex items-center justify-center"><i class="fa-solid fa-sun text-xs"></i></span>
                         <span id="themeLabel" class="hidden sm:inline">Silver Showroom</span>
                     </button>
-
                     <a href="#contact" class="hidden sm:inline-flex items-center px-5 py-2.5 rounded-full bg-mBlue hover:bg-mBlueHover text-white text-xs font-semibold tracking-wider uppercase transition-all shadow-lg shadow-mBlue/25">
                         Initiate Contact
                     </a>
-
                     <button id="mobileMenuBtn" aria-label="Open Navigation" class="lg:hidden w-10 h-10 rounded-full showroom-pill flex items-center justify-center text-inkPrimary">
                         <i class="fa-solid fa-bars text-sm"></i>
                     </button>
@@ -335,24 +277,19 @@
             </div>
         </div>
 
-        <!-- Mobile Slide-Down Drawer -->
         <div id="mobileMenu" class="hidden lg:hidden glass-drawer backdrop-blur-2xl hairline-t px-6 py-6 space-y-4">
             <a href="#overview" class="mobile-nav-link block text-sm font-medium text-inkSecondary hover:text-inkPrimary">Overview</a>
-            <a href="#telemetry" class="mobile-nav-link block text-sm font-medium text-inkSecondary hover:text-inkPrimary">Telemetry</a>
+            <a href="#enterprise" class="mobile-nav-link block text-sm font-medium text-inkSecondary hover:text-inkPrimary">Enterprise Alignment</a>
             <a href="#experience" class="mobile-nav-link block text-sm font-medium text-inkSecondary hover:text-inkPrimary">Experience</a>
-            <a href="#capabilities" class="mobile-nav-link block text-sm font-medium text-inkSecondary hover:text-inkPrimary">Capabilities</a>
+            <a href="#capabilities" class="mobile-nav-link block text-sm font-medium text-inkSecondary hover:text-inkPrimary">SAP Skills</a>
             <a href="#devsecops" class="mobile-nav-link block text-sm font-medium text-inkSecondary hover:text-inkPrimary">DevSecOps</a>
             <a href="#credentials" class="mobile-nav-link block text-sm font-medium text-inkSecondary hover:text-inkPrimary">Credentials</a>
             <a href="#contact" class="mobile-nav-link block text-sm font-semibold text-mBlue">Initiate Contact</a>
         </div>
     </header>
 
-    <!-- ===================================================================== -->
-    <!-- SECTION 01: EDITORIAL HERO WITH AERODYNAMIC LIGHT TRAILS              -->
-    <!-- ===================================================================== -->
+    <!-- SECTION 01: EDITORIAL HERO -->
     <section id="overview" class="relative bg-showroomBase lighting-hero pt-20 pb-20 sm:pt-28 sm:pb-24 overflow-hidden scroll-mt-20">
-        
-        <!-- Sweeping Aerodynamic Automotive Silhouette Light Trails (SVG Background) -->
         <svg class="absolute inset-0 w-full h-full pointer-events-none opacity-85" viewBox="0 0 1440 760" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
             <defs>
                 <linearGradient id="aeroGrad1" x1="0%" y1="50%" x2="100%" y2="20%">
@@ -367,43 +304,35 @@
                     <stop offset="100%" stop-color="#1C69D4" stop-opacity="0"/>
                 </linearGradient>
             </defs>
-            <!-- Upper Coupe Roofline Sweep -->
             <path d="M-80 540 C 260 510, 520 190, 940 165 C 1180 150, 1340 215, 1540 250" stroke="url(#aeroGrad1)" stroke-width="1.75"/>
             <path d="M-80 540 C 260 510, 520 190, 940 165 C 1180 150, 1340 215, 1540 250" stroke="#00B2FF" stroke-width="2.2" stroke-linecap="round" class="aero-trail-animated"/>
-            <!-- Lower Shoulder Line Sweep -->
             <path d="M-60 615 C 340 595, 640 320, 1080 285 C 1270 270, 1410 310, 1540 340" stroke="url(#aeroGrad2)" stroke-width="1.25"/>
-            <!-- Subtle Precision Horizon Line -->
             <path d="M120 675 C 540 655, 960 540, 1480 485" stroke="var(--svg-stroke-crimson)" stroke-width="1" stroke-dasharray="6 10"/>
         </svg>
 
         <div class="relative z-10 max-w-7xl mx-auto px-6 sm:px-10 lg:px-14">
             <div class="max-w-4xl space-y-7">
-                
-                <!-- Role Eyebrow Pill -->
                 <div class="inline-flex items-center space-x-3 px-4 py-2 rounded-full showroom-pill">
                     <span class="relative flex h-2 w-2">
                         <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
                         <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
                     </span>
                     <span class="font-mono text-[11px] sm:text-xs font-semibold uppercase tracking-[0.18em] text-inkSecondary">
-                        Site Reliability &amp; Cloud Infrastructure Engineer
+                        ENTERPRISE SAP BASIS, CLOUD INFRASTRUCTURE &amp; SAP SECURITY
                     </span>
                 </div>
 
-                <!-- Metallic Display Headline -->
                 <h1 class="text-5xl sm:text-7xl lg:text-[5.25rem] font-extrabold tracking-[-0.04em] leading-[1.03] metallic-headline pb-1">
                     Rohit Madolappa Parit
                 </h1>
 
-                <!-- Automotive-Grade Engineering Summary -->
                 <p class="text-lg sm:text-2xl text-inkSecondary font-light leading-relaxed max-w-3xl">
-                    Architecting zero-downtime cloud infrastructure, automated DevSecOps pipelines, and high-availability enterprise platforms engineered for mission-critical reliability.
+                    Delivering resilient SAP Basis operations, VMware virtualization, and user authorization administration—engineered for the scale, auditability, and S/4HANA cloud standards of Fortune 500 enterprises.
                 </p>
 
-                <!-- Primary Pill CTA Row -->
                 <div class="pt-3 flex flex-wrap items-center gap-3.5">
-                    <a href="#telemetry" class="inline-flex items-center px-7 py-3.5 rounded-full bg-mBlue hover:bg-mBlueHover text-white text-xs font-semibold uppercase tracking-[0.15em] transition-all shadow-xl shadow-mBlue/25">
-                        <span>Explore Telemetry</span>
+                    <a href="#enterprise" class="inline-flex items-center px-7 py-3.5 rounded-full bg-mBlue hover:bg-mBlueHover text-white text-xs font-semibold uppercase tracking-[0.15em] transition-all shadow-xl shadow-mBlue/25">
+                        <span>Enterprise SAP Standards</span>
                         <i class="fa-solid fa-arrow-down ml-2.5 text-[11px]"></i>
                     </a>
                     <a href="#contact" class="showroom-pill inline-flex items-center px-7 py-3.5 rounded-full text-inkPrimary text-xs font-semibold uppercase tracking-[0.15em]">
@@ -421,320 +350,249 @@
         </div>
     </section>
 
-    <!-- ===================================================================== -->
-    <!-- SECTION 02: OPEN BORDERLESS PERFORMANCE TELEMETRY STRIP               -->
-    <!-- ===================================================================== -->
+    <!-- SECTION 02: TELEMETRY STRIP -->
     <section id="telemetry" class="relative bg-showroomMid hairline-t hairline-b py-14 sm:py-16 scroll-mt-20">
         <div class="max-w-7xl mx-auto px-6 sm:px-10 lg:px-14">
             <div class="grid grid-cols-2 lg:grid-cols-4 gap-y-10 gap-x-8">
-                
-                <!-- Metric 01 -->
                 <div class="md:pr-6 hairline-md-r">
-                    <div class="flex items-center space-x-2 mb-2">
-                        <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
-                        <span class="font-mono text-[11px] uppercase tracking-[0.18em] text-inkMuted">Production Uptime</span>
-                    </div>
-                    <div class="text-4xl sm:text-5xl font-extrabold tracking-tight telemetry-numeral font-mono">
-                        <span class="count-up" data-target="99.95" data-decimals="2" data-suffix="%">99.95%</span>
-                    </div>
-                    <p class="text-xs sm:text-sm text-inkSecondary mt-2">
-                        Sustained across 100+ hybrid Linux, Windows &amp; SAP systems
-                    </p>
+                    <div class="font-mono text-[11px] uppercase tracking-[0.18em] text-inkMuted mb-2">User &amp; Role Control</div>
+                    <div class="text-3xl sm:text-4xl font-extrabold telemetry-numeral">SU01 / PFCG</div>
+                    <p class="text-xs sm:text-sm text-inkSecondary mt-2">Lifecycle provisioning &amp; role-based access support</p>
                 </div>
-
-                <!-- Metric 02 -->
                 <div class="md:px-4 lg:border-r lg:border-[var(--hairline)]">
-                    <div class="flex items-center space-x-2 mb-2">
-                        <span class="w-1.5 h-1.5 rounded-full bg-mCyan"></span>
-                        <span class="font-mono text-[11px] uppercase tracking-[0.18em] text-inkMuted">VM Provisioning</span>
-                    </div>
-                    <div class="text-4xl sm:text-5xl font-extrabold tracking-tight telemetry-numeral font-mono">
-                        <span class="count-up" data-target="-40" data-decimals="0" data-suffix="%">-40%</span>
-                    </div>
-                    <p class="text-xs sm:text-sm text-inkSecondary mt-2">
-                        Deployment lead time reduction via VMware capacity tuning
-                    </p>
+                    <div class="font-mono text-[11px] uppercase tracking-[0.18em] text-inkMuted mb-2">Audit &amp; Diagnostics</div>
+                    <div class="text-3xl sm:text-4xl font-extrabold telemetry-numeral">SU53 / ST22</div>
+                    <p class="text-xs sm:text-sm text-inkSecondary mt-2">Authorization check traces &amp; system log analysis</p>
                 </div>
-
-                <!-- Metric 03 -->
                 <div class="md:pr-6 hairline-md-r">
-                    <div class="flex items-center space-x-2 mb-2">
-                        <span class="w-1.5 h-1.5 rounded-full bg-mBlue"></span>
-                        <span class="font-mono text-[11px] uppercase tracking-[0.18em] text-inkMuted">Incident MTTR</span>
-                    </div>
-                    <div class="text-4xl sm:text-5xl font-extrabold tracking-tight telemetry-numeral font-mono">
-                        <span class="count-up" data-target="-30" data-decimals="0" data-suffix="%">-30%</span>
-                    </div>
-                    <p class="text-xs sm:text-sm text-inkSecondary mt-2">
-                        Faster recovery across 30+ monthly P1/P2 incidents &amp; RCAs
-                    </p>
+                    <div class="font-mono text-[11px] uppercase tracking-[0.18em] text-inkMuted mb-2">Enterprise Landscape</div>
+                    <div class="text-3xl sm:text-4xl font-extrabold telemetry-numeral">DEV / QAS / PRD</div>
+                    <p class="text-xs sm:text-sm text-inkSecondary mt-2">Transport concepts, OS/DB upgrades &amp; refreshes</p>
                 </div>
-
-                <!-- Metric 04 -->
                 <div class="md:pl-4">
-                    <div class="flex items-center space-x-2 mb-2">
-                        <span class="w-1.5 h-1.5 rounded-full bg-mCrimson"></span>
-                        <span class="font-mono text-[11px] uppercase tracking-[0.18em] text-inkMuted">STMS Regressions</span>
-                    </div>
-                    <div class="text-4xl sm:text-5xl font-extrabold tracking-tight telemetry-numeral font-mono">
-                        <span class="count-up" data-target="0" data-decimals="0" data-suffix="">0</span>
-                    </div>
-                    <p class="text-xs sm:text-sm text-inkSecondary mt-2">
-                        Critical regressions across 40+ monthly SAP transports
-                    </p>
+                    <div class="font-mono text-[11px] uppercase tracking-[0.18em] text-inkMuted mb-2">Target Architecture</div>
+                    <div class="text-3xl sm:text-4xl font-extrabold telemetry-numeral">S/4HANA &amp; GRC</div>
+                    <p class="text-xs sm:text-sm text-inkSecondary mt-2">Expanding into SoD, ARA &amp; Fiori access governance</p>
                 </div>
-
             </div>
         </div>
     </section>
 
-    <!-- ===================================================================== -->
-    <!-- SECTION 03: MISSION-CRITICAL OPERATIONS (ASYMMETRIC EDITORIAL SPLIT)  -->
-    <!-- ===================================================================== -->
-    <section id="experience" class="reveal relative bg-showroomBase lighting-left py-24 sm:py-32 hairline-b scroll-mt-20">
+    <!-- NEW SECTION: ENTERPRISE SAP BENCHMARKING -->
+    <section id="enterprise" class="reveal relative bg-showroomBase lighting-center py-24 sm:py-28 hairline-b scroll-mt-20">
         <div class="max-w-7xl mx-auto px-6 sm:px-10 lg:px-14">
-            
+            <div class="max-w-3xl mb-14 space-y-3">
+                <span class="font-mono text-xs uppercase tracking-[0.2em] text-mCyan font-semibold block">
+                    01 // Enterprise SAP Benchmark
+                </span>
+                <h2 class="text-3xl sm:text-5xl font-bold tracking-[-0.03em] text-inkPrimary">
+                    Aligned With Global SAP Leaders
+                </h2>
+                <p class="text-base text-inkSecondary leading-relaxed">
+                    Over 90% of Fortune 500 enterprises depend on SAP landscapes. Studying how global leaders in automotive, pharma, and consulting operate SAP Basis guides how I approach security, uptime, and governance.
+                </p>
+            </div>
+
+            <div class="hairline-t hairline-divide">
+                <div class="py-8 grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+                    <div class="lg:col-span-4 space-y-1">
+                        <span class="font-mono text-xs text-mCyan font-semibold">AUTOMOTIVE &amp; MANUFACTURING</span>
+                        <h3 class="text-xl font-bold text-inkPrimary">Zero-Downtime Supply Chains</h3>
+                    </div>
+                    <div class="lg:col-span-5 text-sm text-inkSecondary leading-relaxed">
+                        Global manufacturers like <strong class="text-inkPrimary">BMW, Pirelli, and Honda</strong> run tightly integrated SAP S/4HANA and manufacturing workloads where Basis stability directly protects production lines.
+                    </div>
+                    <div class="lg:col-span-3 flex flex-wrap gap-2 lg:justify-end">
+                        <span class="showroom-pill px-3.5 py-1.5 rounded-full text-xs text-inkPrimary">OS/DB Upgrades</span>
+                        <span class="showroom-pill px-3.5 py-1.5 rounded-full text-xs text-inkPrimary">VMware HA</span>
+                    </div>
+                </div>
+
+                <div class="py-8 grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+                    <div class="lg:col-span-4 space-y-1">
+                        <span class="font-mono text-xs text-mBlue font-semibold">PHARMA &amp; HEALTHCARE</span>
+                        <h3 class="text-xl font-bold text-inkPrimary">Audit-Ready Access Governance</h3>
+                    </div>
+                    <div class="lg:col-span-5 text-sm text-inkSecondary leading-relaxed">
+                        Regulated leaders such as <strong class="text-inkPrimary">Takeda, Boehringer Ingelheim, and Medtronic</strong> consolidate global ERP instances and enforce strict least-privilege and Segregation of Duties (SoD) controls.
+                    </div>
+                    <div class="lg:col-span-3 flex flex-wrap gap-2 lg:justify-end">
+                        <span class="showroom-pill px-3.5 py-1.5 rounded-full text-xs text-inkPrimary">Least Privilege</span>
+                        <span class="showroom-pill px-3.5 py-1.5 rounded-full text-xs text-inkPrimary">ISO-27001 / GDPR</span>
+                    </div>
+                </div>
+
+                <div class="py-8 grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+                    <div class="lg:col-span-4 space-y-1">
+                        <span class="font-mono text-xs text-emerald-400 font-semibold">CLOUD &amp; CONSULTING</span>
+                        <h3 class="text-xl font-bold text-inkPrimary">RISE with SAP &amp; Hybrid Cloud</h3>
+                    </div>
+                    <div class="lg:col-span-5 text-sm text-inkSecondary leading-relaxed">
+                        Advisory firms like <strong class="text-inkPrimary">Deloitte</strong> and cloud-first enterprises migrate SAP estates onto AWS and Azure, pairing traditional Basis operations with automated DevSecOps and monitoring.
+                    </div>
+                    <div class="lg:col-span-3 flex flex-wrap gap-2 lg:justify-end">
+                        <span class="showroom-pill px-3.5 py-1.5 rounded-full text-xs text-inkPrimary">AWS / Hybrid Cloud</span>
+                        <span class="showroom-pill px-3.5 py-1.5 rounded-full text-xs text-inkPrimary">CI/CD Security</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 03: EXPERIENCE -->
+    <section id="experience" class="reveal relative bg-showroomMid lighting-left py-24 sm:py-32 hairline-b scroll-mt-20">
+        <div class="max-w-7xl mx-auto px-6 sm:px-10 lg:px-14">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
-                
-                <!-- Left Sticky Editorial Column (No Box Container) -->
                 <div class="lg:col-span-4 lg:sticky lg:top-28 space-y-5">
                     <span class="font-mono text-xs uppercase tracking-[0.2em] text-mCyan font-semibold block">
-                        01 // Mission-Critical Operations
+                        02 // Mission-Critical Operations
                     </span>
                     <h2 class="text-3xl sm:text-4xl font-bold tracking-[-0.03em] text-inkPrimary leading-tight">
-                        Iplanet Cloud Solution Pvt Ltd
+                        iPlanet Cloud Solutions Pvt. Ltd.
                     </h2>
                     <p class="text-base sm:text-lg font-medium text-mBlue">
-                        System Administrator
+                        Technical Operations Engineer | SAP Basis &amp; Authorization Support
                     </p>
-
-                    <!-- Live Status Pill -->
                     <div class="pt-1 flex flex-wrap items-center gap-2.5">
                         <span class="inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-full bg-emerald-500/15 text-emerald-400 font-mono text-xs font-semibold">
                             <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-                            <span>02/2026 &ndash; Present</span>
+                            <span>1+ Year Experience</span>
                         </span>
                         <span class="showroom-pill px-3.5 py-1.5 rounded-full font-mono text-xs text-inkSecondary">
                             Pune, India
                         </span>
                     </div>
-
                     <p class="text-sm text-inkSecondary leading-relaxed pt-2">
-                        Delivering round-the-clock hybrid data center reliability, VMware fleet orchestration, SAP Basis landscape governance, and rapid P1/P2 incident resolution for enterprise production environments.
+                        Managing end-to-end banking transaction presentment and hybrid data center infrastructure alongside SAP Basis operations, VMware virtualization, and user authorization support.
                     </p>
                 </div>
 
-                <!-- Right Open Editorial Achievement Rows Separated by Hairline Dividers -->
                 <div class="lg:col-span-8 hairline-divide">
-                    
-                    <!-- Achievement 01 -->
                     <div class="pb-8 flex items-start space-x-5 group">
                         <span class="font-mono text-xs font-bold text-mBlue pt-1.5 shrink-0">01</span>
                         <div class="space-y-1.5">
                             <h3 class="text-lg sm:text-xl font-semibold text-inkPrimary group-hover:text-mBlue transition-colors">
-                                High Availability &amp; Data Center Operations
+                                Hybrid Data Center &amp; SAP Basis Operations
                             </h3>
                             <p class="text-sm sm:text-base text-inkSecondary leading-relaxed">
-                                Managed hybrid data center operations across <strong class="text-inkPrimary font-semibold">100+ production Linux and Windows servers</strong>, sustaining <strong class="text-inkPrimary font-semibold">99.95% uptime</strong> and <strong class="text-inkPrimary font-semibold">100% physical and logical security compliance</strong>.
+                                Manage day-to-day enterprise infrastructure and SAP Basis environments, including system monitoring, access coordination, and high-priority incident resolution across Linux and Windows servers.
                             </p>
                         </div>
                     </div>
 
-                    <!-- Achievement 02 -->
                     <div class="py-8 flex items-start space-x-5 group">
                         <span class="font-mono text-xs font-bold text-mBlue pt-1.5 shrink-0">02</span>
                         <div class="space-y-1.5">
                             <h3 class="text-lg sm:text-xl font-semibold text-inkPrimary group-hover:text-mBlue transition-colors">
-                                VMware Virtualization &amp; Provisioning
+                                VMware Virtualization &amp; OS/DB Lifecycle
                             </h3>
                             <p class="text-sm sm:text-base text-inkSecondary leading-relaxed">
-                                Administered <strong class="text-inkPrimary font-semibold">100+ virtual machines</strong>&mdash;leading automated VM provisioning, compute/storage resource allocation, snapshot lifecycle management, and capacity tuning to cut deployment time by <strong class="text-inkPrimary font-semibold">40%</strong>.
+                                Administer VMware virtual machines, snapshots, and resource allocation supporting SAP production workloads; execute OS upgrades, database upgrades, and database refreshes with zero data loss.
                             </p>
                         </div>
                     </div>
 
-                    <!-- Achievement 03 -->
                     <div class="py-8 flex items-start space-x-5 group">
                         <span class="font-mono text-xs font-bold text-mBlue pt-1.5 shrink-0">03</span>
                         <div class="space-y-1.5">
                             <h3 class="text-lg sm:text-xl font-semibold text-inkPrimary group-hover:text-mBlue transition-colors">
-                                OS Upgrades &amp; Server Reliability
+                                SAP User &amp; Authorization Administration
                             </h3>
                             <p class="text-sm sm:text-base text-inkSecondary leading-relaxed">
-                                Executed planned OS upgrades, zero-day security patching, deep kernel/system log analysis, and performance troubleshooting across multi-OS Linux and Windows server fleets to eliminate bottlenecks.
+                                Execute SAP user and authorization activities using <span class="font-mono text-xs text-mCyan">SU01, PFCG, and SU53</span>, including user lifecycle maintenance, role assignment support, and initial root-cause analysis of missing authorization checks.
                             </p>
                         </div>
                     </div>
 
-                    <!-- Achievement 04 -->
                     <div class="py-8 flex items-start space-x-5 group">
                         <span class="font-mono text-xs font-bold text-mBlue pt-1.5 shrink-0">04</span>
                         <div class="space-y-1.5">
                             <h3 class="text-lg sm:text-xl font-semibold text-inkPrimary group-hover:text-mBlue transition-colors">
-                                SAP Basis &amp; Kernel Upgrades
+                                Least-Privilege &amp; Security Compliance
                             </h3>
                             <p class="text-sm sm:text-base text-inkSecondary leading-relaxed">
-                                Maintained <strong class="text-inkPrimary font-semibold">99.95% availability</strong> across <strong class="text-inkPrimary font-semibold">3&ndash;4 SAP landscapes (DEV, QAS, PRD)</strong>, executing PAM-verified SAP kernel upgrades and daily proactive health diagnostics (<span class="font-mono text-xs text-mCyan">SM50, SM66, SM21, ST22, DB02</span>) with minimal maintenance windows.
+                                Fulfill SAP access requests aligned with least-privilege principles while building expertise in Segregation of Duties (SoD), access reviews, and ISO-27001/GDPR compliance practices.
                             </p>
                         </div>
                     </div>
 
-                    <!-- Achievement 05 -->
-                    <div class="py-8 flex items-start space-x-5 group">
+                    <div class="pt-8 flex items-start space-x-5 group">
                         <span class="font-mono text-xs font-bold text-mBlue pt-1.5 shrink-0">05</span>
                         <div class="space-y-1.5">
                             <h3 class="text-lg sm:text-xl font-semibold text-inkPrimary group-hover:text-mBlue transition-colors">
-                                Database Refreshes &amp; Change Management
+                                Global Banking Transaction Presentment
                             </h3>
                             <p class="text-sm sm:text-base text-inkSecondary leading-relaxed">
-                                Led homogeneous database refreshes (<strong class="text-inkPrimary font-semibold">PRD-to-QAS</strong>) with full post-refresh logical system conversion and RFC validation (<span class="font-mono text-xs text-mCyan">BDLS, SM59</span>), executing <strong class="text-inkPrimary font-semibold">40+ monthly STMS transports</strong> with zero critical regressions.
+                                Support mission-critical banking transaction presentment services across international markets (Chile, California, and Texas), coordinating cross-team troubleshooting and detailed operational documentation.
                             </p>
                         </div>
                     </div>
-
-                    <!-- Achievement 06 -->
-                    <div class="py-8 flex items-start space-x-5 group">
-                        <span class="font-mono text-xs font-bold text-mBlue pt-1.5 shrink-0">06</span>
-                        <div class="space-y-1.5">
-                            <h3 class="text-lg sm:text-xl font-semibold text-inkPrimary group-hover:text-mBlue transition-colors">
-                                Access Governance &amp; Network Security
-                            </h3>
-                            <p class="text-sm sm:text-base text-inkSecondary leading-relaxed">
-                                Administered SAP user and role authorizations (<span class="font-mono text-xs text-mCyan">SU01, PFCG, SU53</span>) under strict least-privilege governance alongside site-to-site VPN tunnels, perimeter firewall policies, and cloud security hardening baselines.
-                            </p>
-                        </div>
-                    </div>
-
-                    <!-- Achievement 07 -->
-                    <div class="pt-8 flex items-start space-x-5 group">
-                        <span class="font-mono text-xs font-bold text-mBlue pt-1.5 shrink-0">07</span>
-                        <div class="space-y-1.5">
-                            <h3 class="text-lg sm:text-xl font-semibold text-inkPrimary group-hover:text-mBlue transition-colors">
-                                Incident Response, RCA &amp; Runbooks
-                            </h3>
-                            <p class="text-sm sm:text-base text-inkSecondary leading-relaxed">
-                                Triaged <strong class="text-inkPrimary font-semibold">30+ monthly P1/P2 production incidents</strong>, driving structured Root Cause Analysis (RCA) that reduced MTTR by <strong class="text-inkPrimary font-semibold">30%</strong>, and authored <strong class="text-inkPrimary font-semibold">20+ standardized operational runbooks and SOPs</strong>.
-                            </p>
-                        </div>
-                    </div>
-
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- ===================================================================== -->
-    <!-- SECTION 04: POWERTRAIN & ARCHITECTURE STACK (HORIZONTAL PILL LANES)   -->
-    <!-- ===================================================================== -->
-    <section id="capabilities" class="reveal relative bg-showroomMid py-24 sm:py-32 hairline-b scroll-mt-20">
+    <!-- SECTION 04: SAP SECURITY SKILL MAP -->
+    <section id="capabilities" class="reveal relative bg-showroomBase py-24 sm:py-32 hairline-b scroll-mt-20">
         <div class="max-w-7xl mx-auto px-6 sm:px-10 lg:px-14">
-            
             <div class="max-w-3xl mb-16 space-y-3">
-                <span class="font-mono text-xs uppercase tracking-[0.2em] text-mCyan font-semibold block">
-                    02 // Powertrain &amp; Architecture Stack
-                </span>
-                <h2 class="text-3xl sm:text-5xl font-bold tracking-[-0.03em] text-inkPrimary">
-                    Enterprise Engineering Capabilities
-                </h2>
-                <p class="text-base text-inkSecondary">
-                    Precision-tuned across hybrid systems engineering, site reliability operations, SAP Basis administration, and automated cloud security.
-                </p>
+                <span class="font-mono text-xs uppercase tracking-[0.2em] text-mCyan font-semibold block">03 // SAP Security &amp; Basis Skill Map</span>
+                <h2 class="text-3xl sm:text-5xl font-bold tracking-[-0.03em] text-inkPrimary">Enterprise Technical Capabilities</h2>
+                <p class="text-base text-inkSecondary">Hands-on SAP Basis, infrastructure, and authorization skills paired with active study of enterprise S/4HANA and GRC governance.</p>
             </div>
-
-            <!-- Horizontal Architectural Lanes Separated by Hairlines (Zero Cards/Boxes) -->
             <div class="hairline-t hairline-divide">
-                
-                <!-- Lane 01: Systems & Virtualization -->
                 <div class="py-9 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
-                    <div class="lg:col-span-4 space-y-1">
-                        <div class="flex items-center space-x-2">
-                            <span class="w-2 h-2 rounded-full bg-mCyan"></span>
-                            <span class="font-mono text-xs text-mCyan font-semibold">LANE 01</span>
-                        </div>
-                        <h3 class="text-xl font-bold text-inkPrimary">Systems &amp; Virtualization</h3>
-                    </div>
+                    <div class="lg:col-span-4 space-y-1"><span class="font-mono text-xs text-mCyan font-semibold">AREA 01 · PRODUCTION</span><h3 class="text-xl font-bold text-inkPrimary">SAP User &amp; Role Administration</h3></div>
                     <div class="lg:col-span-8 flex flex-wrap gap-2.5">
-                        <span class="showroom-pill px-4 py-2 rounded-full text-inkPrimary text-xs sm:text-sm font-medium cursor-default">Linux Administration</span>
-                        <span class="showroom-pill px-4 py-2 rounded-full text-inkPrimary text-xs sm:text-sm font-medium cursor-default">Windows Server</span>
-                        <span class="showroom-pill px-4 py-2 rounded-full text-inkPrimary text-xs sm:text-sm font-medium cursor-default">VMware Virtualization</span>
-                        <span class="showroom-pill px-4 py-2 rounded-full text-inkPrimary text-xs sm:text-sm font-medium cursor-default">OS Upgrades &amp; Patching</span>
-                        <span class="showroom-pill px-4 py-2 rounded-full text-inkPrimary text-xs sm:text-sm font-medium cursor-default">Hybrid Data Center Ops</span>
+                        <span class="showroom-pill px-4 py-2 rounded-full text-inkPrimary text-xs sm:text-sm">SU01 – User Maintenance</span>
+                        <span class="showroom-pill px-4 py-2 rounded-full text-inkPrimary text-xs sm:text-sm">PFCG – Role Maintenance</span>
+                        <span class="showroom-pill px-4 py-2 rounded-full text-inkPrimary text-xs sm:text-sm">SU53 – Authorization Check</span>
+                        <span class="showroom-pill px-4 py-2 rounded-full text-inkPrimary text-xs sm:text-sm">User &amp; Role Requests</span>
                     </div>
                 </div>
-
-                <!-- Lane 02: Reliability & SRE Operations -->
                 <div class="py-9 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
-                    <div class="lg:col-span-4 space-y-1">
-                        <div class="flex items-center space-x-2">
-                            <span class="w-2 h-2 rounded-full bg-mBlue"></span>
-                            <span class="font-mono text-xs text-mBlue font-semibold">LANE 02</span>
-                        </div>
-                        <h3 class="text-xl font-bold text-inkPrimary">Reliability &amp; SRE Operations</h3>
-                    </div>
+                    <div class="lg:col-span-4 space-y-1"><span class="font-mono text-xs text-mBlue font-semibold">AREA 02 · INFRASTRUCTURE &amp; BASIS</span><h3 class="text-xl font-bold text-inkPrimary">Cloud, Virtualization &amp; OS</h3></div>
                     <div class="lg:col-span-8 flex flex-wrap gap-2.5">
-                        <span class="showroom-pill px-4 py-2 rounded-full text-inkPrimary text-xs sm:text-sm font-medium cursor-default">Incident Management &amp; RCA</span>
-                        <span class="showroom-pill px-4 py-2 rounded-full text-inkPrimary text-xs sm:text-sm font-medium cursor-default">High Availability (HA)</span>
-                        <span class="showroom-pill px-4 py-2 rounded-full text-inkPrimary text-xs sm:text-sm font-medium cursor-default">Log Analysis &amp; Diagnostics</span>
-                        <span class="showroom-pill px-4 py-2 rounded-full text-inkPrimary text-xs sm:text-sm font-medium cursor-default">System Monitoring</span>
-                        <span class="showroom-pill px-4 py-2 rounded-full text-inkPrimary text-xs sm:text-sm font-medium cursor-default">Runbooks &amp; SOPs</span>
+                        <span class="showroom-pill px-4 py-2 rounded-full text-inkPrimary text-xs sm:text-sm">SAP Basis Operations</span>
+                        <span class="showroom-pill px-4 py-2 rounded-full text-inkPrimary text-xs sm:text-sm">VMware Virtualization</span>
+                        <span class="showroom-pill px-4 py-2 rounded-full text-inkPrimary text-xs sm:text-sm">Linux &amp; Windows Servers</span>
+                        <span class="showroom-pill px-4 py-2 rounded-full text-inkPrimary text-xs sm:text-sm">AWS Fundamentals</span>
+                        <span class="showroom-pill px-4 py-2 rounded-full text-inkPrimary text-xs sm:text-sm">STMS &amp; SM21 / ST22</span>
+                        <span class="showroom-pill px-4 py-2 rounded-full text-inkPrimary text-xs sm:text-sm">Database Refresh Support</span>
                     </div>
                 </div>
-
-                <!-- Lane 03: SAP Basis Administration -->
                 <div class="py-9 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
-                    <div class="lg:col-span-4 space-y-1">
-                        <div class="flex items-center space-x-2">
-                            <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
-                            <span class="font-mono text-xs text-emerald-400 font-semibold">LANE 03</span>
-                        </div>
-                        <h3 class="text-xl font-bold text-inkPrimary">SAP Basis Administration</h3>
-                    </div>
+                    <div class="lg:col-span-4 space-y-1"><span class="font-mono text-xs text-emerald-400 font-semibold">AREA 03 · LEARNING FOCUS</span><h3 class="text-xl font-bold text-inkPrimary">Advanced Authorization Analysis</h3></div>
                     <div class="lg:col-span-8 flex flex-wrap gap-2.5">
-                        <span class="showroom-pill px-4 py-2 rounded-full text-inkPrimary text-xs sm:text-sm font-medium cursor-default">Kernel Upgrades (PAM-Verified)</span>
-                        <span class="showroom-pill px-4 py-2 rounded-full text-inkPrimary text-xs sm:text-sm font-medium cursor-default">Homogeneous DB Refreshes (BDLS/SM59)</span>
-                        <span class="showroom-pill px-4 py-2 rounded-full text-inkPrimary text-xs sm:text-sm font-medium cursor-default">Transport Management (STMS)</span>
-                        <span class="showroom-pill px-4 py-2 rounded-full text-inkPrimary text-xs sm:text-sm font-medium cursor-default">Health Checks (SM50/SM66/SM21/ST22/DB02)</span>
-                        <span class="showroom-pill px-4 py-2 rounded-full text-inkPrimary text-xs sm:text-sm font-medium cursor-default">Auth Governance (SU01/PFCG/SU53)</span>
+                        <span class="showroom-pill px-4 py-2 rounded-full text-inkPrimary text-xs sm:text-sm">SUIM – User Information System</span>
+                        <span class="showroom-pill px-4 py-2 rounded-full text-inkPrimary text-xs sm:text-sm">SU24 – Authorization Defaults</span>
+                        <span class="showroom-pill px-4 py-2 rounded-full text-inkPrimary text-xs sm:text-sm">STAUTHTRACE / ST01</span>
+                        <span class="showroom-pill px-4 py-2 rounded-full text-inkPrimary text-xs sm:text-sm">Composite &amp; Derived Roles</span>
                     </div>
                 </div>
-
-                <!-- Lane 04: Cloud, DevSecOps & Security -->
                 <div class="py-9 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
-                    <div class="lg:col-span-4 space-y-1">
-                        <div class="flex items-center space-x-2">
-                            <span class="w-2 h-2 rounded-full bg-mCrimson"></span>
-                            <span class="font-mono text-xs text-mCrimson font-semibold">LANE 04</span>
-                        </div>
-                        <h3 class="text-xl font-bold text-inkPrimary">Cloud, DevSecOps &amp; Security</h3>
-                    </div>
+                    <div class="lg:col-span-4 space-y-1"><span class="font-mono text-xs text-mCrimson font-semibold">AREA 04 · CAREER ROADMAP</span><h3 class="text-xl font-bold text-inkPrimary">SAP GRC &amp; S/4HANA Security</h3></div>
                     <div class="lg:col-span-8 flex flex-wrap gap-2.5">
-                        <span class="showroom-pill px-4 py-2 rounded-full text-inkPrimary text-xs sm:text-sm font-medium cursor-default">AWS</span>
-                        <span class="showroom-pill px-4 py-2 rounded-full text-inkPrimary text-xs sm:text-sm font-medium cursor-default">Docker</span>
-                        <span class="showroom-pill px-4 py-2 rounded-full text-inkPrimary text-xs sm:text-sm font-medium cursor-default">Jenkins CI/CD</span>
-                        <span class="showroom-pill px-4 py-2 rounded-full text-inkPrimary text-xs sm:text-sm font-medium cursor-default">Python</span>
-                        <span class="showroom-pill px-4 py-2 rounded-full text-inkPrimary text-xs sm:text-sm font-medium cursor-default">Git</span>
-                        <span class="showroom-pill px-4 py-2 rounded-full text-inkPrimary text-xs sm:text-sm font-medium cursor-default">Firewall &amp; Site-to-Site VPN</span>
-                        <span class="showroom-pill px-4 py-2 rounded-full text-inkPrimary text-xs sm:text-sm font-medium cursor-default">Cloud Security</span>
-                        <span class="showroom-pill px-4 py-2 rounded-full text-inkPrimary text-xs sm:text-sm font-medium cursor-default">VAPT (Nmap, Burp Suite, OWASP Top 10)</span>
+                        <span class="showroom-pill px-4 py-2 rounded-full text-inkPrimary text-xs sm:text-sm">Segregation of Duties (SoD)</span>
+                        <span class="showroom-pill px-4 py-2 rounded-full text-inkPrimary text-xs sm:text-sm">SAP GRC Access Control</span>
+                        <span class="showroom-pill px-4 py-2 rounded-full text-inkPrimary text-xs sm:text-sm">Access Risk Analysis (ARA)</span>
+                        <span class="showroom-pill px-4 py-2 rounded-full text-inkPrimary text-xs sm:text-sm">Emergency Access Management</span>
+                        <span class="showroom-pill px-4 py-2 rounded-full text-inkPrimary text-xs sm:text-sm">S/4HANA &amp; Fiori Security</span>
                     </div>
                 </div>
-
             </div>
+            <p class="text-xs text-inkMuted mt-6">Note: Items marked as learning focus or career roadmap are active study areas aligned with Fortune 500 SAP landscapes, distinct from production implementation claims.</p>
         </div>
     </section>
 
-    <!-- ===================================================================== -->
-    <!-- SECTION 05: INTERACTIVE DEVSECOPS DIAGNOSTIC BLUEPRINT                -->
-    <!-- ===================================================================== -->
+    <!-- SECTION 05: INTERACTIVE DEVSECOPS PIPELINE -->
     <section id="devsecops" class="reveal relative bg-showroomDeep lighting-center py-24 sm:py-32 hairline-b scroll-mt-20">
         <div class="max-w-7xl mx-auto px-6 sm:px-10 lg:px-14">
-            
-            <!-- Header & Simulation Trigger -->
             <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-8 mb-16">
                 <div class="max-w-3xl space-y-3">
                     <div class="flex flex-wrap items-center gap-3">
                         <span class="font-mono text-xs uppercase tracking-[0.2em] text-mCyan font-semibold">
-                            03 // DevSecOps Diagnostic Blueprint
+                            04 // DevSecOps Diagnostic Blueprint
                         </span>
                         <span class="showroom-pill px-3 py-1 rounded-full font-mono text-[11px] text-inkSecondary">
                             07/2025 &ndash; 08/2025
@@ -754,79 +612,39 @@
                 </button>
             </div>
 
-            <!-- Connected Horizontal Flow of Circular/Pill Nodes (Zero Rectangular Cards) -->
             <div class="relative pt-6 pb-12">
-                <!-- Horizontal Telemetry Track (Desktop) -->
                 <div class="hidden lg:block absolute top-[3.35rem] left-14 right-14 h-[2px] bg-[var(--hairline)] rounded-full overflow-hidden">
                     <div id="pipelineTrackFill" class="h-full w-0 bg-gradient-to-r from-[#00B2FF] via-[#1C69D4] to-emerald-400 transition-all duration-500"></div>
                 </div>
 
                 <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-7 relative z-10">
-                    
-                    <!-- Stage 01 -->
                     <button onclick="inspectPipelineStage(0)" class="pipeline-node is-active flex flex-col items-center text-center group cursor-pointer focus:outline-none">
-                        <div class="node-disc w-14 h-14 rounded-full text-inkPrimary font-mono text-sm font-bold flex items-center justify-center mb-3.5">
-                            01
-                        </div>
-                        <span class="node-tag px-3.5 py-1.5 rounded-full text-inkSecondary group-hover:text-inkPrimary text-xs font-semibold">
-                            01 Git Commit
-                        </span>
+                        <div class="node-disc w-14 h-14 rounded-full text-inkPrimary font-mono text-sm font-bold flex items-center justify-center mb-3.5">01</div>
+                        <span class="node-tag px-3.5 py-1.5 rounded-full text-inkSecondary group-hover:text-inkPrimary text-xs font-semibold">01 Git Commit</span>
                     </button>
-
-                    <!-- Stage 02 -->
                     <button onclick="inspectPipelineStage(1)" class="pipeline-node flex flex-col items-center text-center group cursor-pointer focus:outline-none">
-                        <div class="node-disc w-14 h-14 rounded-full text-inkPrimary font-mono text-sm font-bold flex items-center justify-center mb-3.5">
-                            02
-                        </div>
-                        <span class="node-tag px-3.5 py-1.5 rounded-full text-inkSecondary group-hover:text-inkPrimary text-xs font-semibold">
-                            02 Jenkins Orchestrator
-                        </span>
+                        <div class="node-disc w-14 h-14 rounded-full text-inkPrimary font-mono text-sm font-bold flex items-center justify-center mb-3.5">02</div>
+                        <span class="node-tag px-3.5 py-1.5 rounded-full text-inkSecondary group-hover:text-inkPrimary text-xs font-semibold">02 Jenkins CI</span>
                     </button>
-
-                    <!-- Stage 03 -->
                     <button onclick="inspectPipelineStage(2)" class="pipeline-node flex flex-col items-center text-center group cursor-pointer focus:outline-none">
-                        <div class="node-disc w-14 h-14 rounded-full text-inkPrimary font-mono text-sm font-bold flex items-center justify-center mb-3.5">
-                            03
-                        </div>
-                        <span class="node-tag px-3.5 py-1.5 rounded-full text-inkSecondary group-hover:text-inkPrimary text-xs font-semibold">
-                            03 SAST: SonarQube &amp; Semgrep
-                        </span>
+                        <div class="node-disc w-14 h-14 rounded-full text-inkPrimary font-mono text-sm font-bold flex items-center justify-center mb-3.5">03</div>
+                        <span class="node-tag px-3.5 py-1.5 rounded-full text-inkSecondary group-hover:text-inkPrimary text-xs font-semibold">03 SAST Audit</span>
                     </button>
-
-                    <!-- Stage 04 -->
                     <button onclick="inspectPipelineStage(3)" class="pipeline-node flex flex-col items-center text-center group cursor-pointer focus:outline-none">
-                        <div class="node-disc w-14 h-14 rounded-full text-inkPrimary font-mono text-sm font-bold flex items-center justify-center mb-3.5">
-                            04
-                        </div>
-                        <span class="node-tag px-3.5 py-1.5 rounded-full text-inkSecondary group-hover:text-inkPrimary text-xs font-semibold">
-                            04 Docker Ephemeral Stage
-                        </span>
+                        <div class="node-disc w-14 h-14 rounded-full text-inkPrimary font-mono text-sm font-bold flex items-center justify-center mb-3.5">04</div>
+                        <span class="node-tag px-3.5 py-1.5 rounded-full text-inkSecondary group-hover:text-inkPrimary text-xs font-semibold">04 Docker Stage</span>
                     </button>
-
-                    <!-- Stage 05 -->
                     <button onclick="inspectPipelineStage(4)" class="pipeline-node flex flex-col items-center text-center group cursor-pointer focus:outline-none">
-                        <div class="node-disc w-14 h-14 rounded-full text-inkPrimary font-mono text-sm font-bold flex items-center justify-center mb-3.5">
-                            05
-                        </div>
-                        <span class="node-tag px-3.5 py-1.5 rounded-full text-inkSecondary group-hover:text-inkPrimary text-xs font-semibold">
-                            05 DAST: OWASP ZAP &amp; OpenVAS
-                        </span>
+                        <div class="node-disc w-14 h-14 rounded-full text-inkPrimary font-mono text-sm font-bold flex items-center justify-center mb-3.5">05</div>
+                        <span class="node-tag px-3.5 py-1.5 rounded-full text-inkSecondary group-hover:text-inkPrimary text-xs font-semibold">05 DAST Probe</span>
                     </button>
-
-                    <!-- Stage 06 -->
                     <button onclick="inspectPipelineStage(5)" class="pipeline-node flex flex-col items-center text-center group cursor-pointer focus:outline-none">
-                        <div class="node-disc w-14 h-14 rounded-full text-inkPrimary font-mono text-sm font-bold flex items-center justify-center mb-3.5">
-                            06
-                        </div>
-                        <span class="node-tag px-3.5 py-1.5 rounded-full text-inkSecondary group-hover:text-inkPrimary text-xs font-semibold">
-                            06 Release Gate
-                        </span>
+                        <div class="node-disc w-14 h-14 rounded-full text-inkPrimary font-mono text-sm font-bold flex items-center justify-center mb-3.5">06</div>
+                        <span class="node-tag px-3.5 py-1.5 rounded-full text-inkSecondary group-hover:text-inkPrimary text-xs font-semibold">06 Release Gate</span>
                     </button>
-
                 </div>
             </div>
 
-            <!-- Open Sleek Console Readout Strip (Hairline Rules Only — No Box) -->
             <div class="py-6 hairline-t hairline-b flex flex-col md:flex-row md:items-center justify-between gap-4">
                 <div class="space-y-1">
                     <div id="consoleStageHeader" class="font-mono text-xs uppercase tracking-wider text-mCyan font-semibold">
@@ -841,79 +659,51 @@
                     <span>TELEMETRY READY</span>
                 </span>
             </div>
-
         </div>
     </section>
 
-    <!-- ===================================================================== -->
-    <!-- SECTION 06: ACADEMIC CREDENTIALS & LANGUAGES STRIP                    -->
-    <!-- ===================================================================== -->
+    <!-- SECTION 06: CREDENTIALS -->
     <section id="credentials" class="reveal relative bg-showroomBase py-24 sm:py-32 hairline-b scroll-mt-20">
         <div class="max-w-7xl mx-auto px-6 sm:px-10 lg:px-14">
-            
             <div class="max-w-3xl mb-16 space-y-3">
                 <span class="font-mono text-xs uppercase tracking-[0.2em] text-mCyan font-semibold block">
-                    04 // Academic Credentials &amp; Languages
+                    05 // Academic Credentials &amp; Languages
                 </span>
                 <h2 class="text-3xl sm:text-5xl font-bold tracking-[-0.03em] text-inkPrimary">
-                    Engineering &amp; Cybersecurity Foundation
+                    Cybersecurity Foundation for SAP Security
                 </h2>
             </div>
 
-            <!-- Two-Column Open Typographic Layout Separated by Hairlines (No Boxes) -->
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 pb-16 hairline-b">
-                
-                <!-- Credential 01: C-DAC PG-Diploma -->
                 <div class="space-y-4">
                     <div class="flex flex-wrap items-center gap-2.5">
-                        <span class="px-3.5 py-1 rounded-full bg-mBlue/15 text-mBlue font-mono text-xs font-semibold">
-                            02/2025 &ndash; 08/2025
-                        </span>
-                        <span class="showroom-pill px-3.5 py-1 rounded-full font-mono text-xs text-inkSecondary">
-                            Pune, India
-                        </span>
+                        <span class="px-3.5 py-1 rounded-full bg-mBlue/15 text-mBlue font-mono text-xs font-semibold">6-Month PG Diploma</span>
+                        <span class="showroom-pill px-3.5 py-1 rounded-full font-mono text-xs text-inkSecondary">Central Govt. Certified</span>
                     </div>
-                    <h3 class="text-2xl sm:text-3xl font-bold text-inkPrimary tracking-tight">
-                        PG-Diploma in Cyber Security
-                    </h3>
-                    <p class="text-base font-medium text-mCyan">
-                        Centre for Development of Advanced Computing (C-DAC)
-                    </p>
+                    <h3 class="text-2xl sm:text-3xl font-bold text-inkPrimary tracking-tight">PG-Diploma in Cyber Security</h3>
+                    <p class="text-base font-medium text-mCyan">Centre for Development of Advanced Computing (C-DAC)</p>
                     <p class="text-sm sm:text-base text-inkSecondary leading-relaxed">
                         Intensive postgraduate specialization in Linux &amp; Windows Server hardening, enterprise TCP/IP networking, VPN &amp; firewall engineering, PKI, cyber forensics, VAPT, and automated DevSecOps pipelines.
                     </p>
                 </div>
 
-                <!-- Credential 02: B.Tech CSE -->
                 <div class="space-y-4">
                     <div class="flex flex-wrap items-center gap-2.5">
-                        <span class="px-3.5 py-1 rounded-full bg-emerald-500/15 text-emerald-400 font-mono text-xs font-semibold">
-                            9.03 CGPA
-                        </span>
-                        <span class="showroom-pill px-3.5 py-1 rounded-full font-mono text-xs text-inkSecondary">
-                            2020 &ndash; 2024
-                        </span>
+                        <span class="px-3.5 py-1 rounded-full bg-emerald-500/15 text-emerald-400 font-mono text-xs font-semibold">9.03 CGPA</span>
+                        <span class="showroom-pill px-3.5 py-1 rounded-full font-mono text-xs text-inkSecondary">2020 &ndash; 2024</span>
                     </div>
-                    <h3 class="text-2xl sm:text-3xl font-bold text-inkPrimary tracking-tight">
-                        B.Tech in Computer Science &amp; Engineering
-                    </h3>
-                    <p class="text-base font-medium text-mCyan">
-                        SVERI&rsquo;s College of Engineering
-                    </p>
+                    <h3 class="text-2xl sm:text-3xl font-bold text-inkPrimary tracking-tight">B.Tech in Computer Science &amp; Engineering</h3>
+                    <p class="text-base font-medium text-mCyan">SVERI&rsquo;s College of Engineering</p>
                     <p class="text-sm sm:text-base text-inkSecondary leading-relaxed">
                         Graduated with First Class with Distinction (<strong class="text-inkPrimary font-semibold">9.03 CGPA</strong>), building strong foundations in operating systems, distributed computing, computer networks, and software engineering.
                     </p>
                 </div>
-
             </div>
 
-            <!-- Compact Spoken Languages Pill Strip -->
             <div class="pt-10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                 <div class="flex items-center space-x-2.5">
                     <i class="fa-solid fa-globe text-mBlue text-sm"></i>
-                    <span class="font-mono text-xs uppercase tracking-[0.18em] text-inkMuted font-semibold">
-                        Spoken Languages
-                    </span>
+                    <span class="font-mono text-xs uppercase tracking-[0.18em] text-inkMuted font-semibold">Spoken Languages</span>
                 </div>
                 <div class="flex flex-wrap items-center gap-2.5">
                     <span class="showroom-pill px-4 py-1.5 rounded-full text-inkPrimary text-xs sm:text-sm font-medium">English</span>
@@ -922,68 +712,51 @@
                     <span class="showroom-pill px-4 py-1.5 rounded-full text-inkPrimary text-xs sm:text-sm font-medium">Kannada</span>
                 </div>
             </div>
-
         </div>
     </section>
 
-    <!-- ===================================================================== -->
-    <!-- SECTION 07: EXECUTIVE SHOWROOM CLOSING & CONTACT                      -->
-    <!-- ===================================================================== -->
+    <!-- SECTION 07: CONTACT -->
     <section id="contact" class="reveal relative bg-showroomMid lighting-hero pt-24 pb-14 sm:pt-32 sm:pb-16 scroll-mt-20">
         <div class="max-w-7xl mx-auto px-6 sm:px-10 lg:px-14">
-            
             <div class="max-w-4xl space-y-6 pb-16 hairline-b">
-                <span class="font-mono text-xs uppercase tracking-[0.2em] text-mCyan font-semibold block">
-                    05 // Executive Contact
-                </span>
+                <span class="font-mono text-xs uppercase tracking-[0.2em] text-mCyan font-semibold block">06 // Executive Contact</span>
                 <h2 class="text-4xl sm:text-6xl font-extrabold tracking-[-0.035em] leading-[1.06] metallic-headline pb-1">
-                    Ready to Engineer Zero-Downtime Systems
+                    Building Secure Access Across SAP Landscapes
                 </h2>
                 <p class="text-base sm:text-lg text-inkSecondary max-w-2xl leading-relaxed">
-                    Available for Site Reliability Engineering (SRE), Cloud Infrastructure, DevSecOps, and Enterprise System Administration opportunities across automotive and mission-critical digital organizations.
+                    Open to SAP Security Analyst, SAP Authorization Administrator, and Cloud/SRE opportunities within enterprise SAP Basis environments.
                 </p>
 
-                <!-- Clickable Pill Contact Links (Zero Square Boxes) -->
                 <div class="pt-4 flex flex-wrap items-center gap-3.5">
                     <a href="tel:+917875209477" class="showroom-pill inline-flex items-center space-x-2.5 px-5 py-3 rounded-full text-inkPrimary text-xs sm:text-sm font-semibold">
                         <i class="fa-solid fa-phone text-mBlue"></i>
                         <span>+91 7875209477</span>
                     </a>
-
                     <a href="mailto:rohitparit70@gmail.com" class="showroom-pill inline-flex items-center space-x-2.5 px-5 py-3 rounded-full text-inkPrimary text-xs sm:text-sm font-semibold">
                         <i class="fa-solid fa-envelope text-mCyan"></i>
                         <span>rohitparit70@gmail.com</span>
                     </a>
-
                     <a href="https://www.linkedin.com/in/rohit-parit" target="_blank" rel="noopener noreferrer" class="inline-flex items-center space-x-2.5 px-5 py-3 rounded-full bg-mBlue hover:bg-mBlueHover text-white text-xs sm:text-sm font-semibold transition-all shadow-lg shadow-mBlue/25">
                         <i class="fa-brands fa-linkedin-in"></i>
                         <span>linkedin.com/in/rohit-parit</span>
                     </a>
-
                     <a href="https://github.com/rohitparit7875" target="_blank" rel="noopener noreferrer" class="showroom-pill inline-flex items-center space-x-2.5 px-5 py-3 rounded-full text-inkPrimary text-xs sm:text-sm font-semibold">
                         <i class="fa-brands fa-github text-mCyan"></i>
                         <span>github.com/rohitparit7875</span>
                     </a>
-
                     <span class="showroom-pill inline-flex items-center space-x-2.5 px-5 py-3 rounded-full text-inkSecondary text-xs sm:text-sm font-medium">
                         <i class="fa-solid fa-location-dot text-mCrimson"></i>
                         <span>Solapur / Pune, Maharashtra, India</span>
                     </span>
                 </div>
 
-                <!-- Quick Copy Utility Pills -->
                 <div class="pt-2 flex flex-wrap items-center gap-2.5">
-                    <button onclick="copyToClipboard('rohitparit70@gmail.com', 'Email address')" class="text-xs font-mono text-inkMuted hover:text-mBlue transition-colors cursor-pointer underline underline-offset-4">
-                        Copy Email
-                    </button>
+                    <button onclick="copyToClipboard('rohitparit70@gmail.com', 'Email address')" class="text-xs font-mono text-inkMuted hover:text-mBlue transition-colors cursor-pointer underline underline-offset-4">Copy Email</button>
                     <span class="text-inkMuted">&bull;</span>
-                    <button onclick="copyToClipboard('+91 7875209477', 'Phone number')" class="text-xs font-mono text-inkMuted hover:text-mBlue transition-colors cursor-pointer underline underline-offset-4">
-                        Copy Phone
-                    </button>
+                    <button onclick="copyToClipboard('+91 7875209477', 'Phone number')" class="text-xs font-mono text-inkMuted hover:text-mBlue transition-colors cursor-pointer underline underline-offset-4">Copy Phone</button>
                 </div>
             </div>
 
-            <!-- Minimalist Showroom Footer -->
             <footer class="pt-10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-inkMuted">
                 <div class="flex items-center space-x-3">
                     <span class="inline-flex items-center space-x-[2px]" aria-hidden="true">
@@ -991,17 +764,13 @@
                         <span class="w-[2px] h-3 rounded-full bg-[#1C69D4] transform -skew-x-12"></span>
                         <span class="w-[2px] h-3 rounded-full bg-[#E11D48] transform -skew-x-12"></span>
                     </span>
-                    <span>&copy; 2026 <strong class="text-inkPrimary font-semibold">rohit.parit</strong> &mdash; Site Reliability, Cloud Infrastructure &amp; Enterprise Security</span>
+                    <span>&copy; 2026 <strong class="text-inkPrimary font-semibold">rohit.parit</strong> &mdash; SAP Basis, Cloud &amp; Security</span>
                 </div>
-                <div class="font-mono text-[11px]">
-                    Engineered for Zero-Downtime Reliability
-                </div>
+                <div class="font-mono text-[11px]">Engineered for Enterprise SAP Governance</div>
             </footer>
-
         </div>
     </section>
 
-    <!-- Tactile Pill Notification Toast -->
     <div id="toast" class="fixed bottom-6 right-6 z-50 transform translate-y-16 opacity-0 transition-all duration-300 pointer-events-none">
         <div class="px-5 py-3 rounded-full bg-mBlue text-white font-mono text-xs font-semibold shadow-2xl flex items-center space-x-2">
             <i class="fa-solid fa-check text-[11px]"></i>
@@ -1010,15 +779,11 @@
     </div>
 
     <script>
-        // =====================================================================
-        // 1. SHOWROOM DARK / LIGHT MODE SWITCHER (PERSISTED IN LOCALSTORAGE)
-        // =====================================================================
         function updateThemeToggleUI() {
             const isLight = document.documentElement.classList.contains('light-theme');
             const iconEl = document.getElementById('themeIcon');
             const labelEl = document.getElementById('themeLabel');
             if (!iconEl || !labelEl) return;
-
             if (isLight) {
                 iconEl.innerHTML = '<i class="fa-solid fa-moon text-xs"></i>';
                 iconEl.className = 'text-mBlue flex items-center justify-center';
@@ -1046,108 +811,25 @@
         }
         updateThemeToggleUI();
 
-        // =====================================================================
-        // 2. MOBILE NAVIGATION DRAWER
-        // =====================================================================
         const mobileMenuBtn = document.getElementById('mobileMenuBtn');
         const mobileMenu = document.getElementById('mobileMenu');
-        mobileMenuBtn.addEventListener('click', () => {
-            mobileMenu.classList.toggle('hidden');
-        });
-        document.querySelectorAll('.mobile-nav-link').forEach(link => {
-            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
-        });
+        mobileMenuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+        document.querySelectorAll('.mobile-nav-link').forEach(link => link.addEventListener('click', () => mobileMenu.classList.add('hidden')));
 
-        // =====================================================================
-        // 3. SCROLL REVEAL & ANIMATED TELEMETRY COUNT-UP
-        // =====================================================================
         const revealObserver = new IntersectionObserver((entries) => {
             entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('active');
-                }
+                if (entry.isIntersecting) entry.target.classList.add('active');
             });
         }, { threshold: 0.12 });
-
         document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
 
-        // Animated Count-Up for Telemetry Numerals
-        let countersAnimated = false;
-        const telemetrySection = document.getElementById('telemetry');
-        const counterObserver = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting && !countersAnimated) {
-                    countersAnimated = true;
-                    document.querySelectorAll('.count-up').forEach(el => {
-                        const target = parseFloat(el.dataset.target);
-                        const decimals = parseInt(el.dataset.decimals || '0', 10);
-                        const suffix = el.dataset.suffix || '';
-                        const duration = 1400;
-                        const startTime = performance.now();
-
-                        function animateValue(now) {
-                            const elapsed = now - startTime;
-                            const progress = Math.min(elapsed / duration, 1);
-                            // Ease-out cubic curve
-                            const eased = 1 - Math.pow(1 - progress, 3);
-                            const current = target * eased;
-                            el.textContent = current.toFixed(decimals) + suffix;
-                            if (progress < 1) {
-                                requestAnimationFrame(animateValue);
-                            } else {
-                                el.textContent = target.toFixed(decimals) + suffix;
-                            }
-                        }
-                        requestAnimationFrame(animateValue);
-                    });
-                }
-            });
-        }, { threshold: 0.35 });
-
-        if (telemetrySection) {
-            counterObserver.observe(telemetrySection);
-        }
-
-        // =====================================================================
-        // 4. INTERACTIVE DEVSECOPS PIPELINE DIAGNOSTICS & SIMULATION
-        // =====================================================================
         const pipelineStages = [
-            {
-                header: 'STAGE 01 // GIT COMMIT & SIGNED WEBHOOK DISPATCH',
-                detail: 'Branch push verified; cryptographic webhook payload dispatched to Jenkins CI controller to initiate automated security build.',
-                badge: 'WEBHOOK VERIFIED',
-                progress: '0%'
-            },
-            {
-                header: 'STAGE 02 // JENKINS CI ORCHESTRATOR INITIALIZED',
-                detail: 'Ephemeral pipeline workspace provisioned; build dependencies resolved and isolated worker containers spun up.',
-                badge: 'BUILD ORCHESTRATED',
-                progress: '20%'
-            },
-            {
-                header: 'STAGE 03 // SAST: SONARQUBE & SEMGREP CODE AUDIT',
-                detail: 'Static AST and rule-based pattern scanning completed across source tree — 0 critical vulnerabilities, 0 hardcoded secrets detected.',
-                badge: 'SAST PASSED (0 HIGH)',
-                progress: '40%'
-            },
-            {
-                header: 'STAGE 04 // DOCKER EPHEMERAL STAGING DEPLOYMENT',
-                detail: 'Hardened container image built and deployed into isolated Docker staging network with least-privilege runtime policies.',
-                badge: 'CONTAINER LIVE',
-                progress: '60%'
-            },
-            {
-                header: 'STAGE 05 // DAST: OWASP ZAP & OPENVAS RUNTIME PROBE',
-                detail: 'Automated active penetration probes executed for XSS, SQLi, CSRF, and CVE exposure — all endpoints hardened.',
-                badge: 'DAST CLEAN',
-                progress: '80%'
-            },
-            {
-                header: 'STAGE 06 // AUTOMATED PRODUCTION RELEASE GATE',
-                detail: 'All SAST + DAST compliance thresholds satisfied; signed container artifact promoted for zero-downtime deployment.',
-                badge: 'RELEASE APPROVED',
-                progress: '100%'
-            }
+            { header: 'STAGE 01 // GIT COMMIT & SIGNED WEBHOOK DISPATCH', detail: 'Branch push verified; cryptographic webhook payload dispatched to Jenkins CI controller to initiate automated security build.', badge: 'WEBHOOK VERIFIED', progress: '0%' },
+            { header: 'STAGE 02 // JENKINS CI ORCHESTRATOR INITIALIZED', detail: 'Ephemeral pipeline workspace provisioned; build dependencies resolved and isolated worker containers spun up.', badge: 'BUILD ORCHESTRATED', progress: '20%' },
+            { header: 'STAGE 03 // SAST: SONARQUBE & SEMGREP CODE AUDIT', detail: 'Static AST and rule-based pattern scanning completed across source tree — 0 critical vulnerabilities, 0 hardcoded secrets detected.', badge: 'SAST PASSED (0 HIGH)', progress: '40%' },
+            { header: 'STAGE 04 // DOCKER EPHEMERAL STAGING DEPLOYMENT', detail: 'Hardened container image built and deployed into isolated Docker staging network with least-privilege runtime policies.', badge: 'CONTAINER LIVE', progress: '60%' },
+            { header: 'STAGE 05 // DAST: OWASP ZAP & OPENVAS RUNTIME PROBE', detail: 'Automated active penetration probes executed for XSS, SQLi, CSRF, and CVE exposure — all endpoints hardened.', badge: 'DAST CLEAN', progress: '80%' },
+            { header: 'STAGE 06 // AUTOMATED PRODUCTION RELEASE GATE', detail: 'All SAST + DAST compliance thresholds satisfied; signed container artifact promoted for zero-downtime deployment.', badge: 'RELEASE APPROVED', progress: '100%' }
         ];
 
         const pipelineNodes = document.querySelectorAll('.pipeline-node');
@@ -1160,34 +842,21 @@
         function inspectPipelineStage(index) {
             const stage = pipelineStages[index];
             if (!stage) return;
-
-            pipelineNodes.forEach((node, idx) => {
-                if (idx <= index) {
-                    node.classList.add('is-active');
-                } else {
-                    node.classList.remove('is-active');
-                }
-            });
-
+            pipelineNodes.forEach((node, idx) => node.classList.toggle('is-active', idx <= index));
             if (trackFill) trackFill.style.width = stage.progress;
             if (consoleHeader) consoleHeader.textContent = stage.header;
             if (consoleText) consoleText.textContent = stage.detail;
-            if (consoleBadge) {
-                consoleBadge.innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span><span>${stage.badge}</span>`;
-            }
+            if (consoleBadge) consoleBadge.innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span><span>${stage.badge}</span>`;
         }
 
         function runPipelineSimulation() {
             if (simulationTimer) clearInterval(simulationTimer);
             const btnText = document.getElementById('simBtnText');
             const btnIcon = document.getElementById('simBtnIcon');
-
             btnText.textContent = 'Running Diagnostics...';
             btnIcon.className = 'fa-solid fa-circle-notch fa-spin text-[11px]';
-
             let currentStep = 0;
             inspectPipelineStage(currentStep);
-
             simulationTimer = setInterval(() => {
                 currentStep++;
                 if (currentStep < pipelineStages.length) {
@@ -1201,9 +870,6 @@
             }, 900);
         }
 
-        // =====================================================================
-        // 5. CLIPBOARD UTILITY (IFRAME-SAFE EXEC-COMMAND + TOAST)
-        // =====================================================================
         function copyToClipboard(text, label) {
             const tempInput = document.createElement('textarea');
             tempInput.value = text;
@@ -1215,7 +881,7 @@
                 document.execCommand('copy');
                 showToast(`${label} copied to clipboard`);
             } catch (err) {
-                showToast(`Copy failed — please select manually`);
+                showToast('Copy failed — please select manually');
             }
             document.body.removeChild(tempInput);
         }
@@ -1227,7 +893,6 @@
             toastMsg.textContent = msg;
             toast.classList.remove('translate-y-16', 'opacity-0');
             toast.classList.add('translate-y-0', 'opacity-100');
-
             if (toastTimeout) clearTimeout(toastTimeout);
             toastTimeout = setTimeout(() => {
                 toast.classList.add('translate-y-16', 'opacity-0');
